@@ -22,6 +22,6 @@ repositories {
 dependencies {
     /* ... */
 
-    modImplementation "maven.modrinth:area_lib:0.2.3"
+    modImplementation "maven.modrinth:area_lib:${project.area_lib_version}"
 }
 ```
