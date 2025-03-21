@@ -25,3 +25,32 @@ dependencies {
     modImplementation "maven.modrinth:area_lib:${project.area_lib_version}"
 }
 ```
+
+## AreaLib Entrypoint
+You can retrieve the `AreaSavedData` using:
+
+```java
+AreaLib.getSavedData(Level)
+```
+
+Additionally, you can directly access an area using:
+```java
+getServerArea(MinecraftServer, ResourceLocation)
+```
+and
+```java
+getClientArea(ResourceLocation)
+```
+
+## AreaSavedData
+The `AreaSavedData` stores all areas and is automatically synchronized with all clients.
+
+To get a specific area you can use the `AreaSavedData#get(ResourceLocation)` method
+
+## Area
+To check if a position is inside an area use
+`Area#contains(Level, Vec3)`
+
+Additionally
+`Area#contains(Entity)`
+can be used as a shortcut
