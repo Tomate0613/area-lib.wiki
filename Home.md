@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Docs for >=0.8.0 version is currently [here](https://github.com/Tomate0613/area-lib/tree/26.1/docs)
+
 ## Getting Started
 
 To get started use the [Modrinth Maven](https://support.modrinth.com/en/articles/8801191-modrinth-maven) to add this mod as a dependency
